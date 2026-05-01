@@ -1,40 +1,36 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=556B2F"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=D3968C"/>
 
 <br>
 
 <div align="center">
-  <img height="150" src="https://i.imgur.com/aXIQLp8.png" />
+  <img height="150" src="https://i.imgur.com/Pj0Si5y.jpeg" />
 </div>
 
 <div align="center">
+  
   <b>`duboaventura`</b>
-  <br>
   <samp>
-    Oie! Eu sou <b>Eduarda</b>
+      <br>
+      Olá! Eu sou a <b>Duda!</b>
   </samp>
 </div>
 
-<br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f8418b&size=22&center=true&vCenter=true&width=900&lines=Pode+me+chamar+de+Duda;Sou+uma+estudante+de+Computer+Science;I'm+also+a+Designer;Be+welcome!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&color=839958&size=22&center=true&vCenter=true&width=900&lines=Sou+uma+estudante+de+Computer+Science;Tamb%C3%A9m+gosto+muito+de+Design" />
 </div>
 
 <br><br>
 
 <div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=duboaventura&theme=moonlight" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=duboaventura&theme=moonlight" />
-
-  <br>
-  
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=duboaventura&theme=moonlight&utcOffset=8" />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=duboaventura&theme=moonlight" />
+  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=duboaventura&theme=moonlight" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=duboaventura&theme=jolly&hide_border=true&locale=pt_BR" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=duboaventura&theme=dracula&hide_border=true&locale=pt_BR&card_width=510" />
 </div>
 
 <br>
@@ -54,18 +50,20 @@
 
   <br>
 
-  <div align="center">
+<div align="center">
+  <samp>
     <b>Contact me:</b>
-    <br><br>
+  </samp>
+  <br><br>
 
-    <a href="mailto:eduarda.boaventura03@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-dd4b40?style=for-the-badge&logo=gmail&logoColor=fff">
-    </a>
+  <a href="mailto:eduarda.boaventura03@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-dd4b40?style=for-the-badge&logo=gmail&logoColor=fff">
+  </a>
 
-    <a href="https://www.linkedin.com/in/eduardaboaventura/">
-      <img src="https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff">
-    </a>
-  </div>
+  <a href="https://www.linkedin.com/in/eduardaboaventura/">
+    <img src="https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff">
+  </a>
+</div>
 
   <br>
 
@@ -73,19 +71,4 @@
 
 <br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&color=556B2F&section=footer"/>
-
-<!--
-**duboaventura/duboaventura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=gradient&color=D3968C&section=footer"/>
