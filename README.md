@@ -17,7 +17,7 @@
 
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&color=839958&size=22&center=true&vCenter=true&width=900&lines=Sou+uma+estudante+de+Computer+Science;Tamb%C3%A9m+gosto+muito+de+Design" />
+  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&color=839958&size=22&center=true&vCenter=true&width=900&lines=Sou+estudante+de+Computer+Science;Tamb%C3%A9m+gosto+muito+de+Design+!" />
 </div>
 
 <br><br>
